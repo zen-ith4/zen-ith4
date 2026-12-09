@@ -1,6 +1,6 @@
 Arman
 
-I mostly write JavaScript. It's the language I'm most comfortable in, and I haven't had the patience to properly learn another one, so most of what I build ends up in JS.
+I mostly write JavaScript, and I've been learning and using it for about a year now. It's the language I'm most comfortable in, and I haven't had the patience to properly learn another one, so most of what I build ends up in JS.
 
 I use AI tools when I code, like most developers do these days. I read what they produce and change it myself where it doesn't make sense to me, so I don't treat it as a black box.
 
